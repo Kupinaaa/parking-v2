@@ -1,0 +1,29 @@
+# Claude project settings
+.claude/
+
+# Generated data (too large for git)
+data/*.csv
+
+# Trained model artifacts
+model/*.pkl
+model/*.pt
+model/*.npz
+model/_*
+
+# Temporary best-checkpoint files written during training
+*_best.pt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Word temp files
+~$*.docx
+
+# Jupyter
+.ipynb_checkpoints/
